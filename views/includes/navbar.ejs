@@ -1,0 +1,158 @@
+<style>
+   .btn-search{
+    background-color:#fe424d;
+    color: #fff;
+    border-radius: 25px;
+    padding: 0 1rem 0 1rem;
+   }
+   .btn-search:hover{
+    background-color:#fe424d;
+    color: #fff;
+   }
+   .btn-search i{
+    display: inline;
+    margin-right: 0.5rem;
+   }
+   .search-inp{
+    border-radius: 25px;
+    padding: 0.5rem, 3rem, 0.5rem,3rem;
+    font-size: 1rem;
+   }
+   .toggle-btn{
+    border: none;
+    /* background: linear-gradient(135deg, #ff9a9e, #fad0c4, #a18cd1); */
+    background: linear-gradient(135deg, #f90db6, #47a6c6, #fadb12); 
+    border-radius:8px;
+    padding:0.2rem;
+}
+   
+</style>
+
+<!-- <nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="/listings"><i class="fa-solid fa-compass"></i></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <div class="navbar-nav">
+          <a class="nav-link" href="/listings">Explore</a>
+    </div>
+    </div>
+        <div class="navbar-nav mx-auto"> 
+          <div class="position-absolute start-50 translate-middle-x">
+          <form class="d-flex" role="search">
+            <input 
+            class="form-control me-2 search-inp" 
+            type="search" 
+            placeholder="Search Destination..." 
+            >
+            <button class="btn btn-search" type="submit"><i class="fa-solid fa-magnifying-glass"></i>Search</button>
+          </form>
+        </div>
+
+        <div>
+          <button
+            class="toggle-btn ms-auto"
+            onclick="toggleTheme()"
+            >
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+        
+      <div class="navbar-nav ms-auto align-items-center">
+          <a class="nav-link" href="/listings/new">Airbnb your home</a>
+        <% if(!currentUser) { %>
+          <a class="nav-link" href="/signup"><b>Sign up</b></a>
+           <a class="nav-link" href="/login"><b>Log in</b></a>
+        <% } %>
+        <% if(currentUser) { %>
+          <a class="nav-link" href="/logout"><b>Log out</b></a>
+        <% } %>
+        </div>
+      </div>
+  </div>
+</nav> -->
+
+
+<nav class="navbar navbar-expand-md bg-body-light border-bottom sticky-top">
+  <div class="container-fluid">
+
+    <!-- Brand -->
+    <a class="navbar-brand" href="/listings">
+      <i class="fa-solid fa-compass"></i>
+    </a>
+
+    <!-- Toggler -->
+    <button
+      class="navbar-toggler"
+      type="button"
+      data-bs-toggle="collapse"
+      data-bs-target="#navbarNav"
+      aria-controls="navbarNav"
+      aria-expanded="false"
+    >
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Collapsible Content -->
+    <div class="collapse navbar-collapse" id="navbarNav">
+
+      <!-- Left Links -->
+      <ul class="navbar-nav me-auto align-items-md-center">
+        <li class="nav-item">
+          <a class="nav-link link-name" href="/listings">Explore</a>
+        </li>
+
+        <!-- Search (moves inside menu on mobile) -->
+        <li class="nav-item d-md-none mt-2">
+          <form class="d-flex">
+            <input class="form-control me-2 search-inp" type="search" placeholder="Search Destination..." />
+            <button class="btn btn-search" type="submit">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </form>
+        </li>
+      </ul>
+
+      <!-- Center Search (desktop only) -->
+      <form class="d-none d-md-flex mx-auto">
+        <input class="form-control me-2 search-inp" type="search" placeholder="Search Destination..." />
+        <button class="btn btn-search" type="submit">
+          <i class="fa-solid fa-magnifying-glass"></i>Search</button>
+      </form>
+
+      <!-- Right Links -->
+      <ul class="navbar-nav ms-auto align-items-md-center">
+
+        <!-- Theme Toggle -->
+        <li class="nav-item mt-2">
+          <button class="toggle-btn nav-link" onclick="toggleTheme()">
+            <i id="themeIcon" class="fa-solid fa-moon"></i>
+          </button>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="/listings/new">Airbnb your home</a>
+        </li>
+
+        <% if(!currentUser) { %>
+          <li class="nav-item">
+            <a class="nav-link" href="/signup">Sign up</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="/login">Log in</a>
+          </li>
+        <% } %>
+
+        <% if(currentUser) { %>
+          <li class="nav-item">
+            <a class="nav-link" href="/logout">Log out</a>
+          </li>
+        <% } %>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
